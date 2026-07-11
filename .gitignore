@@ -1,0 +1,32 @@
+# Ignore IDE settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignore Gradle and Java build files
+.gradle/
+build/
+target/
+*.class
+*.jar
+*.war
+
+# Ignore Node.js and frontend build files
+node_modules/
+dist/
+dev/
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore local properties or secrets
+.env
+.env.local
+.env.*.local
+*.local
