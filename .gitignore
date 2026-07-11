@@ -30,3 +30,7 @@ Thumbs.db
 .env.local
 .env.*.local
 *.local
+
+# Ignore specific doc files
+Blog_frontend/Huong_dan_gan_API_Admin.md
+Blog_frontend/Huong_dan_test_frontend.md
